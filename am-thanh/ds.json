@@ -1,0 +1,283 @@
+{
+ "nhac": {
+  "bien": "nhac/bien.mp3",
+  "dong": "nhac/dong.mp3",
+  "ket": "nhac/ket.mp3",
+  "menu": "nhac/menu.mp3",
+  "rung": "nhac/rung.mp3",
+  "vui": "nhac/vui.mp3",
+  "dong-nhanh": {
+   "tep": "nhac/dong-nhanh.ogg",
+   "vong": [
+    0,
+    41.026
+   ]
+  },
+  "dong-bi-an": {
+   "tep": "nhac/dong-bi-an.ogg",
+   "vong": [
+    0,
+    65.041
+   ]
+  },
+  "dong-em": {
+   "tep": "nhac/dong-em.ogg",
+   "vong": [
+    0,
+    71.111
+   ]
+  },
+  "vui-nhanh": {
+   "tep": "nhac/vui-nhanh.ogg",
+   "vong": [
+    0,
+    35.165
+   ]
+  },
+  "vui-bi-an": {
+   "tep": "nhac/vui-bi-an.ogg",
+   "vong": [
+    0,
+    55.749
+   ]
+  },
+  "vui-em": {
+   "tep": "nhac/vui-em.ogg",
+   "vong": [
+    0,
+    60.952
+   ]
+  },
+  "bien-nhanh": {
+   "tep": "nhac/bien-nhanh.ogg",
+   "vong": [
+    0,
+    70.33
+   ]
+  },
+  "bien-bi-an": {
+   "tep": "nhac/bien-bi-an.ogg",
+   "vong": [
+    0,
+    111.498
+   ]
+  },
+  "bien-em": {
+   "tep": "nhac/bien-em.ogg",
+   "vong": [
+    0,
+    121.905
+   ]
+  },
+  "rung-nhanh": {
+   "tep": "nhac/rung-nhanh.ogg",
+   "vong": [
+    0,
+    59.077
+   ]
+  },
+  "rung-bi-an": {
+   "tep": "nhac/rung-bi-an.ogg",
+   "vong": [
+    0,
+    93.659
+   ]
+  },
+  "rung-em": {
+   "tep": "nhac/rung-em.ogg",
+   "vong": [
+    0,
+    102.4
+   ]
+  },
+  "ket-bi-an": {
+   "tep": "nhac/ket-bi-an.ogg",
+   "vong": [
+    0,
+    130.081
+   ]
+  },
+  "ket-em": {
+   "tep": "nhac/ket-em.ogg",
+   "vong": [
+    0,
+    142.222
+   ]
+  }
+ },
+ "sfx": {
+  "cham": [
+   "sfx/cham.mp3",
+   "sfx/cham-2.ogg",
+   "sfx/cham-3.ogg"
+  ],
+  "chon": "sfx/chon.mp3",
+  "dat": [
+   "sfx/dat.mp3",
+   "sfx/dat-2.ogg",
+   "sfx/dat-3.ogg"
+  ],
+  "dung": [
+   "sfx/dung.mp3",
+   "sfx/dung-2.ogg",
+   "sfx/dung-3.ogg"
+  ],
+  "ket": "sfx/ket.mp3",
+  "lat": [
+   "sfx/lat.mp3",
+   "sfx/lat-2.ogg",
+   "sfx/lat-3.ogg"
+  ],
+  "mo": [
+   "sfx/mo.mp3",
+   "sfx/mo-2.ogg",
+   "sfx/mo-3.ogg"
+  ],
+  "nhan": "sfx/nhan.mp3",
+  "nhat": "sfx/nhat.mp3",
+  "nut": [
+   "sfx/nut.mp3",
+   "sfx/nut-2.ogg",
+   "sfx/nut-3.ogg"
+  ],
+  "phep": "sfx/phep.mp3",
+  "sai": "sfx/sai.mp3",
+  "sang": "sfx/sang.mp3",
+  "trang": [
+   "sfx/trang.mp3",
+   "sfx/trang-2.ogg",
+   "sfx/trang-3.ogg"
+  ],
+  "phep_FIRE": "sfx/phep-fire.ogg",
+  "phep_WIND": "sfx/phep-wind.ogg",
+  "phep_WATER": "sfx/phep-water.ogg",
+  "phep_ICE": "sfx/phep-ice.ogg",
+  "phep_LIGHT": "sfx/phep-light.ogg",
+  "phep_THUNDER": "sfx/phep-thunder.ogg",
+  "phep_EARTH": "sfx/phep-earth.ogg",
+  "phep_PLANT": "sfx/phep-plant.ogg",
+  "vat_NOTE": "sfx/vat-giay.ogg",
+  "vat_MAP": "sfx/vat-giay.ogg",
+  "vat_FRAME": "sfx/vat-giay.ogg",
+  "vat_DREAM-PAGE": "sfx/vat-giay.ogg",
+  "vat_PAGE": "sfx/vat-giay.ogg",
+  "vat_BOOKMARK": "sfx/vat-giay.ogg",
+  "vat_PHOTO": "sfx/vat-giay.ogg",
+  "vat_DRAWING": "sfx/vat-giay.ogg",
+  "vat_CARD": "sfx/vat-giay.ogg",
+  "vat_PAPER": "sfx/vat-giay.ogg",
+  "vat_CLOTH": "sfx/vat-vai.ogg",
+  "vat_SAIL": "sfx/vat-vai.ogg",
+  "vat_SCARF": "sfx/vat-vai.ogg",
+  "vat_GLOVE": "sfx/vat-vai.ogg",
+  "vat_SOCK": "sfx/vat-vai.ogg",
+  "vat_THREAD": "sfx/vat-vai.ogg",
+  "vat_HANKY": "sfx/vat-vai.ogg",
+  "vat_T2.CLOTH": "sfx/vat-vai.ogg",
+  "vat_WOOL": "sfx/vat-vai.ogg",
+  "vat_FLEECE": "sfx/vat-vai.ogg",
+  "vat_MITTEN": "sfx/vat-vai.ogg",
+  "vat_GLOVES": "sfx/vat-vai.ogg",
+  "vat_DROP": "sfx/vat-nuoc.ogg",
+  "vat_BUBBLE": "sfx/vat-nuoc.ogg",
+  "vat_SPONGE": "sfx/vat-nuoc.ogg",
+  "vat_CANDLE": "sfx/vat-lua.ogg",
+  "vat_TORCH": "sfx/vat-lua.ogg",
+  "vat_EMBER": "sfx/vat-lua.ogg",
+  "vat_LAMP": "sfx/vat-den.ogg",
+  "vat_LANTERN": "sfx/vat-den.ogg",
+  "vat_BATTERY": "sfx/vat-den.ogg",
+  "vat_LAMPION": "sfx/vat-den.ogg",
+  "vat_FIREFLY": "sfx/vat-den.ogg",
+  "vat_SPOON": "sfx/vat-kim-loai.ogg",
+  "vat_WIRE": "sfx/vat-kim-loai.ogg",
+  "vat_COIN": "sfx/vat-kim-loai.ogg",
+  "vat_RING": "sfx/vat-kim-loai.ogg",
+  "vat_SCALE": "sfx/vat-kim-loai.ogg",
+  "vat_HAMMER": "sfx/vat-bua.ogg",
+  "vat_KEY": "sfx/vat-chia-khoa.ogg",
+  "vat_SWORD": "sfx/vat-kiem.ogg",
+  "vat_SHIELD": "sfx/vat-khien.ogg",
+  "vat_BELL": "sfx/vat-chuong.ogg",
+  "vat_CHIME": "sfx/vat-chuong.ogg",
+  "vat_WHISTLE": "sfx/vat-coi.ogg",
+  "vat_FLUTE": "sfx/vat-coi.ogg",
+  "vat_REED": "sfx/vat-coi.ogg",
+  "vat_BREAD": "sfx/vat-an.ogg",
+  "vat_COOKIE": "sfx/vat-an.ogg",
+  "vat_OLIVE": "sfx/vat-an.ogg",
+  "vat_DATES": "sfx/vat-an.ogg",
+  "vat_DATE": "sfx/vat-an.ogg",
+  "vat_BUN": "sfx/vat-an.ogg",
+  "vat_PANCAKE": "sfx/vat-an.ogg",
+  "vat_BISCUIT": "sfx/vat-an.ogg",
+  "vat_OATCAKE": "sfx/vat-an.ogg",
+  "vat_FIG": "sfx/vat-an.ogg",
+  "vat_POTATO": "sfx/vat-an.ogg",
+  "vat_PEBBLE": "sfx/vat-da.ogg",
+  "vat_SHARD": "sfx/vat-da.ogg",
+  "vat_BEAD": "sfx/vat-da.ogg",
+  "vat_BUTTON": "sfx/vat-da.ogg",
+  "vat_SHELL": "sfx/vat-so-bien.ogg",
+  "vat_FEATHER": "sfx/vat-long-vu.ogg",
+  "vat_TAIL": "sfx/vat-long-vu.ogg",
+  "vat_QUILL": "sfx/vat-long-vu.ogg",
+  "vat_UMBRELLA": "sfx/vat-du.ogg",
+  "vat_KITE": "sfx/vat-du.ogg",
+  "vat_FAN": "sfx/vat-du.ogg",
+  "vat_FLOWER": "sfx/vat-hoa.ogg",
+  "vat_SEED": "sfx/vat-hoa.ogg",
+  "vat_ACORN": "sfx/vat-hoa.ogg",
+  "vat_HEART": "sfx/vat-tim.ogg",
+  "vat_HOME": "sfx/vat-tim.ogg",
+  "vat_FRIEND": "sfx/vat-tim.ogg",
+  "vat_CUP": "sfx/vat-gom.ogg",
+  "vat_DRAIG-CUP": "sfx/vat-gom.ogg",
+  "vat_JAR": "sfx/vat-gom.ogg",
+  "vat_TEA": "sfx/vat-gom.ogg",
+  "vat_NEEDLE": "sfx/vat-kinh.ogg",
+  "vat_PEARL": "sfx/vat-kinh.ogg",
+  "vat_FLAKE": "sfx/vat-kinh.ogg",
+  "vat_BALL": "sfx/vat-bong.ogg",
+  "vat_T4.BALL": "sfx/vat-bong.ogg",
+  "vat_BALLOON": "sfx/vat-bong.ogg",
+  "vat_CHALK": "sfx/vat-viet.ogg",
+  "vat_CHARCOAL": "sfx/vat-viet.ogg",
+  "vat_SONG": "sfx/vat-nhac.ogg",
+  "vat_LULLABY": "sfx/vat-nhac.ogg",
+  "vat_TOP": "sfx/vat-con-quay.ogg",
+  "vat_BROOM": "sfx/vat-go.ogg",
+  "vat_OAR": "sfx/vat-go.ogg"
+ },
+ "ghi_cong": [
+  "“Enchanted Valley” Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "“Frost Waltz” Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "“Teddy Bear Waltz” Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "“Ascending the Vale” Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "“Aquarium” (Camille Saint-Saëns, Le Carnaval des animaux) Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "“Morning” Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/",
+  "“Magic Spell SFX” JaggedStone (opengameart.org), CC0 1.0 (không bắt buộc ghi công)",
+  "“Magic Words + Healing Sound Effect” Spring Spring (opengameart.org), CC0 1.0 (không bắt buộc ghi công)",
+  "“Gem collect SFX” Bobjt (opengameart.org), CC0 1.0 (không bắt buộc ghi công)",
+  "“Win Jingle” Fupi (opengameart.org), CC0 1.0 (không bắt buộc ghi công)",
+  "Tiếng nền môi trường (gió, rừng, hang, nước, lửa, chợ, biển, đêm): tổng hợp bằng ffmpeg/numpy, tự tạo cho game",
+  "“Interface Sounds” Kenney (www.kenney.nl), CC0 1.0 (không bắt buộc ghi công)",
+  "“Music Jingles” Kenney (www.kenney.nl), CC0 1.0 (không bắt buộc ghi công)",
+  "“RPG Audio” Kenney (www.kenney.nl), CC0 1.0 (không bắt buộc ghi công)",
+  "“Impact Sounds” Kenney (www.kenney.nl), CC0 1.0 (không bắt buộc ghi công)",
+  "“Sci-Fi Sounds” Kenney (www.kenney.nl), CC0 1.0 (không bắt buộc ghi công)",
+  "“Digital SFX Set” Kenney (www.kenney.nl), CC0 1.0 (không bắt buộc ghi công)",
+  "“GeneralUser GS” S. Christian Collins (schristiancollins.com), GeneralUser GS License v2.0"
+ ],
+ "nen": {
+  "gio": "nen/gio.ogg",
+  "rung": "nen/rung.ogg",
+  "hang": "nen/hang.ogg",
+  "nuoc": "nen/nuoc.ogg",
+  "lua": "nen/lua.ogg",
+  "cho": "nen/cho.ogg",
+  "bien": "nen/bien.ogg",
+  "dem": "nen/dem.ogg",
+  "vu_tru": "nen/vu_tru.ogg"
+ }
+}
