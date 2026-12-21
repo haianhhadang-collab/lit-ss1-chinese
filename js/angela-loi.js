@@ -1,10 +1,10 @@
 // Sinh bởi chung/dung-lit.py từ LOI-ANGELA-SS1-TRUNG.md, đừng sửa tay.
-CTP.ANGELA_CH = {"cuoi": "truyen-10-11", "manh": "龙卷风", "chu": {"About LIT": "关于LIT", "The story": "故事", "How to play": "怎么玩", "Items": "东西", "Tips": "小提示", "Languages": "语言", "Bong": "蓬蓬", "Bich": "比比", "Leo": "里奥", "Lethe": "勒忒", "Dictionary": "词典", "Spellbook": "魔法书", "Magic page": "魔法页", "Bag": "袋子", "One use": "用一次", "Tool": "工具", "Keepsake": "纪念品", "Hint": "提示", "Memory Album": "纪念册", "Skip ✕": "跳过 ✕", "Next ▶": "下一个 ▶", "Let's play!": "开始玩！", "Goodbye!": "再见！", "For parents: about Lit Education": "给爸爸妈妈：了解Lit Education", "Meet Angela ▶": "认识安吉拉 ▶", "Go to the game": "直接玩", "Welcome back, explorer!": "欢迎回来，小探险家！", "Tap this speech bubble, and I'll show you how to play!": "点一下这个对话框，我来教你怎么玩！", "Options": "选项"}, "thiep": {"en": "你们好！我是安吉拉。", "vi": "Chào các bạn! Chị là Angela.", "py": "nǐ men hǎo wǒ shì ān jí lā"}};
+CTP.ANGELA_CH = {"cuoi": "truyen-10-11", "manh": "龙卷风", "chu": {"About LIT": "关于LIT", "The story": "故事", "How to play": "怎么玩", "Items": "东西", "Tips": "小提示", "Languages": "语言", "Bong": "蓬蓬", "Bich": "比比", "Leo": "里奥", "Lethe": "勒忒", "Dictionary": "词典", "Spellbook": "魔法书", "Magic page": "魔法页", "Bag": "袋子", "One use": "用一次", "Tool": "工具", "Keepsake": "纪念品", "Hint": "提示", "Memory Album": "纪念册", "Skip ✕": "跳过 ✕", "Next ▶": "下一个 ▶", "Let's play!": "开始玩！", "Goodbye!": "再见！", "For parents: about LIT Education": "给爸爸妈妈：了解LIT Education", "Meet Angela ▶": "认识安吉拉 ▶", "Go to the game": "直接玩", "Welcome back, explorer!": "欢迎回来，小探险家！", "Tap this speech bubble, and I'll show you how to play!": "点一下这个对话框，我来教你怎么玩！", "Options": "选项"}, "thiep": {"en": "你们好！我是安吉拉。", "vi": "Chào các bạn! Chị là Angela.", "py": "nǐ men hǎo wǒ shì ān jí lā"}};
 CTP.ANGELA = {
 "mo": [
 {
-"en": "小朋友们，你们好！我是安吉拉，我来自Lit Education。让我带你们去看一看吧！",
-"vi": "Chào các bạn nhỏ! Chị là Angela, đại diện của Lit Education. Để chị dẫn các em đi một vòng khám phá nha.",
+"en": "小朋友们，你们好！我是安吉拉，我来自LIT Education。让我带你们去看一看吧！",
+"vi": "Chào các bạn nhỏ! Chị là Angela, đại diện của LIT Education. Để chị dẫn các em đi một vòng khám phá nha.",
 "py": "xiǎo péng you men nǐ men hǎo wǒ shì ān jí lā wǒ lái zì ràng wǒ dài nǐ men qù kàn yí kàn ba",
 "ma": "M1",
 "t": "chao",
@@ -157,8 +157,8 @@ CTP.ANGELA = {
 "h": "2024d2"
 },
 {
-"en": "告诉你们一个秘密，好吗？这个游戏是蓬蓬和比比的爸爸，跟Lit Education一起做的。所以每一页都像睡觉前听的故事。",
-"vi": "Chị kể cho các em một bí mật nhé? Game này do Bố của Bông và Bịch đồng hành cùng Lit Education làm ra đó. Bởi vậy trang nào cũng giống một câu chuyện kể trước giờ đi ngủ.",
+"en": "告诉你们一个秘密，好吗？这个游戏是蓬蓬和比比的爸爸，跟LIT Education一起做的。所以每一页都像睡觉前听的故事。",
+"vi": "Chị kể cho các em một bí mật nhé? Game này do Bố của Bông và Bịch đồng hành cùng LIT Education làm ra đó. Bởi vậy trang nào cũng giống một câu chuyện kể trước giờ đi ngủ.",
 "py": "gào su nǐ men yí gè mì mì hǎo ma zhè ge yóu xì shì péng peng hé bǐ bi de bà ba gēn yì qǐ zuò de suǒ yǐ měi yí yè dōu xiàng shuì jiào qián tīng de gù shi",
 "ma": "M15",
 "t": "goi-y",
@@ -191,8 +191,8 @@ CTP.ANGELA = {
 "h": "0925c2"
 },
 {
-"en": "《梦想之旅》的第一部分就到这里了。蓬蓬和比比的爸爸，跟Lit Education一起做了这个游戏，让学中文也变成一次冒险。",
-"vi": "Vậy là hết phần đầu tiên Hành trình của những giấc mơ. Bố của Bông và Bịch đồng hành cùng Lit Education làm ra game này, để học tiếng Trung cũng là đi phiêu lưu.",
+"en": "《梦想之旅》的第一部分就到这里了。蓬蓬和比比的爸爸，跟LIT Education一起做了这个游戏，让学中文也变成一次冒险。",
+"vi": "Vậy là hết phần đầu tiên Hành trình của những giấc mơ. Bố của Bông và Bịch đồng hành cùng LIT Education làm ra game này, để học tiếng Trung cũng là đi phiêu lưu.",
 "py": "mèng xiǎng zhī lǚ de dì yī bù fèn jiù dào zhè lǐ le péng peng hé bǐ bi de bà ba gēn yì qǐ zuò le zhè ge yóu xì ràng xué zhōng wén yě biàn chéng yí cì mào xiǎn",
 "ma": "K2",
 "t": "gioi-thieu",
@@ -201,8 +201,8 @@ CTP.ANGELA = {
 "h": "f8fd48"
 },
 {
-"en": "爸爸妈妈想多了解Lit Education吗？这里有一页，是专门给他们的。",
-"vi": "Ba mẹ các bạn có muốn biết thêm về Lit Education không? Có một trang dành riêng cho ba mẹ đây.",
+"en": "爸爸妈妈想多了解LIT Education吗？这里有一页，是专门给他们的。",
+"vi": "Ba mẹ các bạn có muốn biết thêm về LIT Education không? Có một trang dành riêng cho ba mẹ đây.",
 "py": "bà ba mā ma xiǎng duō liǎo jiě ma zhè lǐ yǒu yí yè shì zhuān mén gěi tā men de",
 "ma": "K3",
 "t": "may-tinh",
