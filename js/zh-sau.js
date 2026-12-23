@@ -31,7 +31,7 @@ CTP.PY_UI = {
 "探索": "tàn suǒ",
 "这里需要魔法。找齐所有的字，让魔法页亮起来！": "zhè lǐ xū yào mó fǎ zhǎo qí suǒ yǒu de zì ràng mó fǎ yè liàng qǐ lai",
 "点一下地图上发光的地方。": "diǎn yí xià dì tú shàng fā guāng de dì fang",
-"切换对话语言": "qiē huàn duì huà yǔ yán",
+"切换对话语言": "qiè huàn duì huà yǔ yán",
 "一张新的魔法页": "yì zhāng xīn de mó fǎ yè",
 "你得到了：": "nǐ dé dào le",
 "放进背包": "fàng jìn bēi bāo",
@@ -101,7 +101,7 @@ CTP.PY_UI = {
 "中文 + 越南语": "zhōng wén yuè nán yǔ",
 "只看中文": "zhǐ kàn zhòng wén",
 "只看越南语": "zhǐ kàn yuè nán yǔ",
-"双语：中文在上，越南语在下。在对话框里点“中·VI”可快速切换。": "shuāng yǔ zhōng wén zài shàng yuè nán yǔ zài xià zài duì huà kuāng lǐ diǎn zhōng kě kuài sù qiē huàn",
+"双语：中文在上，越南语在下。在对话框里点“中·VI”可快速切换。": "shuāng yǔ zhōng wén zài shàng yuè nán yǔ zài xià zài duì huà kuāng lǐ diǎn zhōng kě kuài sù qiè huàn",
 "汉字上方有小小的拼音，按声调着色。认熟汉字后可以关掉。": "hàn zì shàng fāng yǒu xiǎo xiǎo de pīn yīn àn shēng diào zhe sè rèn shú hàn zì hòu kě yǐ guān diào",
 "挑战难度": "tiǎo zhàn nán dù",
 "按故事": "àn gù shi",
@@ -120,7 +120,7 @@ CTP.PY_UI = {
 "有录音的句子会自动播放；其他句子点 🔊 听电脑朗读。": "yǒu lù yīn de jù zi huì zì dòng bō fàng qí tā jù zi diǎn tīng diàn nǎo lǎng dú",
 "家长角": "jiā zhǎng jiǎo",
 "打开": "dǎ kāi",
-"按家里孩子的名字，给蓬蓬、比比、里奥起小名和大名。": "àn jiā lǐ hái zi de míng zi gěi péng peng bǐ bi xīn xin qǐ xiǎo míng hé dà míng",
+"按家里孩子的名字，给蓬蓬、比比、里奥起小名和大名。": "àn jiā lǐ hái zi de míng zi gěi péng peng bǐ bi lǐ ào qǐ xiǎo míng hé dà míng",
 "输入密码以开启测试模式。": "shū rù mì mǎ yǐ kāi qǐ cè shì mó shì",
 "测试模式": "cè shì mó shì",
 "开启": "kāi qǐ",
@@ -137,7 +137,7 @@ CTP.PY_UI = {
 "给家长：请输入答案：": "gěi jiā zhǎng qǐng shū rù dá àn",
 "进入": "jìn rù",
 "不太对。": "bú tài duì",
-"把三个角色改成孩子们的名字。新名字会出现在每个故事的旁白和对话里；中文句子里仍用汉字名（蓬蓬、比比、里奥）。名字留空就用默认名。": "bǎ sān gè jué sè gǎi chéng hái zi men de míng zi xīn míng zi huì chū xiàn zài měi gè gù shi de páng bái hé duì huà lǐ zhōng wén jù zi lǐ réng yòng hàn zì míng péng peng bǐ bi xīn xin míng zi liú kòng jiù yòng mò rèn míng",
+"把三个角色改成孩子们的名字。新名字会出现在每个故事的旁白和对话里；中文句子里仍用汉字名（蓬蓬、比比、里奥）。名字留空就用默认名。": "bǎ sān gè jué sè gǎi chéng hái zi men de míng zi xīn míng zi huì chū xiàn zài měi gè gù shi de páng bái hé duì huà lǐ zhōng wén jù zi lǐ réng yòng hàn zì míng péng peng bǐ bi lǐ ào míng zi liú kòng jiù yòng mò rèn míng",
 "小名": "xiǎo míng",
 "大名": "dà míng",
 "中文句子里的角色名仍是汉字名，由录音朗读。越南语称呼（chị、em、cậu、cô bé）与原故事一致。": "zhōng wén jù zi lǐ de jué sè míng réng shì hàn zì míng yóu lù yīn lǎng dú yuè nán yǔ chēng hū yǔ yuán gù shi yí zhì",
@@ -171,7 +171,7 @@ CTP.PY_UI = {
 "真漂亮！": "zhēn piào liang",
 "大姐姐，13岁（默认：蓬蓬 · Ngọc Hà）": "dà jiě jie suì mò rèn péng peng",
 "小弟弟，7岁（默认：比比 · Hải Đăng）": "xiǎo dì di suì mò rèn bǐ bi",
-"小伙伴，6岁（默认：里奥 · Leo）": "xiǎo huǒ bàn suì mò rèn xīn xin",
+"小伙伴，6岁（默认：里奥 · Leo）": "xiǎo huǒ bàn suì mò rèn lǐ ào",
 "点一点图画里的东西。看到字块就点一下捡起来。": "diǎn yì diǎn tú huà lǐ de dōng xi kàn dào zì kuài jiù diǎn yí xià jiǎn qǐ lai",
 "彩色的光点、雪人、落叶都可能藏着字块。点一点去探索。黑暗的地方用蜡烛照亮。": "cǎi sè de guāng diǎn xuě rén luò yè dōu kě néng cáng zhe zì kuài diǎn yì diǎn qù tàn suǒ hēi àn de dì fang yòng là zhú zhào liàng",
 "打开字典，把部件按顺序摆好，听读音，选对图画。": "dǎ kāi zì diǎn bǎ bù jiàn àn shùn xù bǎi hǎo tīng dú yīn xuǎn duì tú huà",
@@ -310,7 +310,7 @@ CTP.PY_UI = {
 "看！一只蜻蜓！": "kàn yì zhī qīng tíng",
 "那是另一盏灯。再看看合同。": "nà shì lìng yì zhǎn dēng zài kàn kan hé tóng",
 "Song ngữ: câu tiếng Trung ở trên, tiếng Việt ở dưới. Trong khung thoại, nút 中·VI đổi nhanh.": "zhōng",
-"Đổi tên ba nhân vật cho trùng tên các con. Tên mới hiện trong lời kể và lời thoại của mọi truyện; phần tiếng Trung vẫn giữ tên chữ Hán (蓬蓬, 比比, 里奥). Để trống ô nào thì ô đó dùng tên mặc định.": "péng peng bǐ bi xīn xin"
+"Đổi tên ba nhân vật cho trùng tên các con. Tên mới hiện trong lời kể và lời thoại của mọi truyện; phần tiếng Trung vẫn giữ tên chữ Hán (蓬蓬, 比比, 里奥). Để trống ô nào thì ô đó dùng tên mặc định.": "péng peng bǐ bi lǐ ào"
 };
 // Bản Trung – Việt · zh-sau.js (11/12/2026)
 // Nạp SAU CÙNG (sau main.js, maica.js). Vá riêng cho bản Trung, không sửa engine chung game/www/js.
